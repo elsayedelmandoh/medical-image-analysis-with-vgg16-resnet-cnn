@@ -8,6 +8,7 @@
 - [Code Structure](#code-structure)
 - [How to Use](#how-to-use)
 - [Contributing](#contributing)
+- [Kaggle Notebook](#kaggle-notebook)
 - [Author](#author)
 
 
@@ -65,6 +66,10 @@ The code is organized into different sections:
 ## Contributing
 
 Contributions are welcome! If you have suggestions, improvements, or additional content to contribute, feel free to open issues, submit pull requests, or provide feedback. 
+
+## Kaggle Notebook
+
+The whole pipeline runs end to end on Kaggle: [Chest X-Ray Pneumonia Detection: A Custom CNN Against VGG16 and ResNet50](https://www.kaggle.com/code/elsayedelmandoh/chest-x-ray-pneumonia-detection-cnn-vgg16-resnet50).
 
 ## Author
 
