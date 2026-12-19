@@ -1,5 +1,7 @@
 # Medical Image Analysis with CNN
 
+Weights & Biases: [chest-x-ray-pneumonia-detection-cnn-vgg16-resnet50](https://forge.coreweave.com/wandb/elsayedelmandoh7/chest-x-ray-pneumonia-detection-cnn-vgg16-resnet50) - the logged run.
+
 ## Table of Contents
 - [Project Objectives](#project-objectives)
 - [Dataset](#dataset)
