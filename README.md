@@ -1,7 +1,5 @@
 # Medical Image Analysis with CNN
 
-Weights & Biases: [chest-x-ray-pneumonia-detection-cnn-vgg16-resnet50](https://forge.coreweave.com/wandb/elsayedelmandoh7/chest-x-ray-pneumonia-detection-cnn-vgg16-resnet50) - the logged run.
-
 ## Table of Contents
 - [Project Objectives](#project-objectives)
 - [Dataset](#dataset)
@@ -72,6 +70,8 @@ Contributions are welcome! If you have suggestions, improvements, or additional 
 ## Kaggle Notebook
 
 The whole pipeline runs end to end on Kaggle: [Chest X-Ray Pneumonia Detection: A Custom CNN Against VGG16 and ResNet50](https://www.kaggle.com/code/elsayedelmandoh/chest-x-ray-pneumonia-detection-cnn-vgg16-resnet50).
+
+Weights & Biases: [chest-x-ray-pneumonia-detection-cnn-vgg16-resnet50](https://forge.coreweave.com/wandb/elsayedelmandoh7/chest-x-ray-pneumonia-detection-cnn-vgg16-resnet50) - the logged run.
 
 ## Author
 
